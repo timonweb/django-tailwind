@@ -6,10 +6,8 @@ import subprocess
 import sys
 from http.client import HTTPException
 
-import pytailwindcss
 from django.core.management.base import BaseCommand
 from django.core.management.base import CommandError
-from pytailwindcss.exceptions import PyTailwindCssException
 
 from tailwind import get_config
 
@@ -395,7 +393,19 @@ tailwind: python manage.py tailwind start"""
         self.print(line)
         self.print("")
 
+    def _import_pytailwindcss(self):
+        try:
+            import pytailwindcss
+            from pytailwindcss.exceptions import PyTailwindCssException
+        except ImportError as err:
+            raise CommandError(
+                "pytailwindcss is required for Tailwind standalone CLI commands. "
+                "Install it with: pip install django-tailwind[standalone]"
+            ) from err
+        return pytailwindcss, PyTailwindCssException
+
     def tailwind_cli_install_command(self):
+        pytailwindcss, PyTailwindCssException = self._import_pytailwindcss()
         try:
             pytailwindcss.install(version=get_config("TAILWIND_STANDALONE_BINARY_VERSION"))
         except (PyTailwindCssException, OSError) as err:
@@ -411,6 +421,7 @@ tailwind: python manage.py tailwind start"""
             sys.exit(0)
 
     def run_tailwind_cli(self, cli_args):
+        pytailwindcss, PyTailwindCssException = self._import_pytailwindcss()
         try:
             result = pytailwindcss.run(
                 shlex.split(cli_args),
