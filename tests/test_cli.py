@@ -636,3 +636,25 @@ def test_tailwind_npm_failure_raises_command_error_v4(settings, app_name):
         call_command("tailwind", "build")
 
     assert exc_info.value.returncode == 1
+
+
+def test_tailwind_standalone_missing_pytailwindcss_raises_command_error(settings, app_name):
+    import sys
+
+    call_command(
+        "tailwind",
+        "init",
+        "--app-name",
+        app_name,
+        "--no-input",
+        "--tailwind-version",
+        "4s",
+    )
+    settings.INSTALLED_APPS += [app_name]
+    settings.TAILWIND_APP_NAME = app_name
+
+    with (
+        mock.patch.dict(sys.modules, {"pytailwindcss": None}),
+        pytest.raises(CommandError, match=r"django-tailwind\[standalone\]"),
+    ):
+        call_command("tailwind", "install")
