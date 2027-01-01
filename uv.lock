@@ -285,13 +285,13 @@ name = "django"
 version = "5.2.18"
 source = { registry = "https://pypi.org/simple" }
 resolution-markers = [
-    "python_full_version < '3.12'",
     "python_full_version >= '3.12'",
+    "python_full_version < '3.12'",
 ]
 dependencies = [
     { name = "asgiref", marker = "python_full_version < '3.12' or extra == 'group-15-django-tailwind-django52' or (extra == 'group-15-django-tailwind-django60' and extra == 'group-15-django-tailwind-django61')" },
     { name = "sqlparse", marker = "python_full_version < '3.12' or extra == 'group-15-django-tailwind-django52' or (extra == 'group-15-django-tailwind-django60' and extra == 'group-15-django-tailwind-django61')" },
-    { name = "tzdata", marker = "(python_full_version < '3.12' and sys_platform == 'win32') or (python_full_version >= '3.12' and extra != 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django60' and extra == 'group-15-django-tailwind-django61') or (sys_platform == 'win32' and extra == 'group-15-django-tailwind-django52') or (sys_platform != 'win32' and extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django60') or (sys_platform != 'win32' and extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django61') or (sys_platform != 'win32' and extra == 'group-15-django-tailwind-django60' and extra == 'group-15-django-tailwind-django61')" },
+    { name = "tzdata", marker = "python_full_version < '3.12' and sys_platform == 'win32' or sys_platform == 'win32' and extra == 'group-15-django-tailwind-django52' or extra == 'group-15-django-tailwind-django52' and (extra == 'group-15-django-tailwind-django60' or extra == 'group-15-django-tailwind-django61') or extra == 'group-15-django-tailwind-django60' and extra == 'group-15-django-tailwind-django61'" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/85/fe/79e692b430c7721bf4b812c328bfe687e73e3f28f56611a6a18a97e887cc/django-5.2.18.tar.gz", hash = "sha256:461c5dd06d2ea16bd5ca37d3f46e4def1d6b0fe7588c6f4e2119517bb0af8b2d", size = 10910238, upload-time = "2026-10-06T13:01:09.371Z" }
 wheels = [
@@ -306,9 +306,9 @@ resolution-markers = [
     "python_full_version >= '3.12'",
 ]
 dependencies = [
-    { name = "asgiref", marker = "(python_full_version >= '3.12' and extra == 'group-15-django-tailwind-django60') or (extra == 'group-15-django-tailwind-django60' and extra == 'group-15-django-tailwind-django61') or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django60') or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django61')" },
-    { name = "sqlparse", marker = "(python_full_version >= '3.12' and extra == 'group-15-django-tailwind-django60') or (extra == 'group-15-django-tailwind-django60' and extra == 'group-15-django-tailwind-django61') or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django60') or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django61')" },
-    { name = "tzdata", marker = "(python_full_version >= '3.12' and sys_platform == 'win32' and extra == 'group-15-django-tailwind-django60') or (python_full_version < '3.12' and extra == 'group-15-django-tailwind-django60' and extra == 'group-15-django-tailwind-django61') or (sys_platform != 'win32' and extra == 'group-15-django-tailwind-django60' and extra == 'group-15-django-tailwind-django61') or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django60') or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django61')" },
+    { name = "asgiref", marker = "python_full_version >= '3.12' and extra == 'group-15-django-tailwind-django60' or extra == 'group-15-django-tailwind-django52' and (extra == 'group-15-django-tailwind-django60' or extra == 'group-15-django-tailwind-django61') or extra == 'group-15-django-tailwind-django60' and extra == 'group-15-django-tailwind-django61'" },
+    { name = "sqlparse", marker = "python_full_version >= '3.12' and extra == 'group-15-django-tailwind-django60' or extra == 'group-15-django-tailwind-django52' and (extra == 'group-15-django-tailwind-django60' or extra == 'group-15-django-tailwind-django61') or extra == 'group-15-django-tailwind-django60' and extra == 'group-15-django-tailwind-django61'" },
+    { name = "tzdata", marker = "python_full_version >= '3.12' and sys_platform == 'win32' and extra == 'group-15-django-tailwind-django60' or extra == 'group-15-django-tailwind-django52' and (extra == 'group-15-django-tailwind-django60' or extra == 'group-15-django-tailwind-django61') or extra == 'group-15-django-tailwind-django60' and extra == 'group-15-django-tailwind-django61'" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/13/1f/e4c69ec67bedee10428875a44b8b4554d0448a264b50298bfa63d2162708/django-6.0.9.tar.gz", hash = "sha256:8ce037c971f421cfb47d38c097ca233a8f6dd42d9e9501a37e02dd7d08c5cb3f", size = 10955325, upload-time = "2026-10-06T12:57:57.479Z" }
 wheels = [
@@ -323,9 +323,9 @@ resolution-markers = [
     "python_full_version >= '3.12'",
 ]
 dependencies = [
-    { name = "asgiref", marker = "(python_full_version >= '3.12' and extra != 'group-15-django-tailwind-django52' and extra != 'group-15-django-tailwind-django60') or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django60') or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django61') or (extra == 'group-15-django-tailwind-django60' and extra == 'group-15-django-tailwind-django61')" },
-    { name = "sqlparse", marker = "(python_full_version >= '3.12' and extra != 'group-15-django-tailwind-django52' and extra != 'group-15-django-tailwind-django60') or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django60') or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django61') or (extra == 'group-15-django-tailwind-django60' and extra == 'group-15-django-tailwind-django61')" },
-    { name = "tzdata", marker = "(python_full_version >= '3.12' and sys_platform == 'win32' and extra != 'group-15-django-tailwind-django52' and extra != 'group-15-django-tailwind-django60') or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django60') or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django61') or (extra == 'group-15-django-tailwind-django60' and extra == 'group-15-django-tailwind-django61')" },
+    { name = "asgiref", marker = "python_full_version >= '3.12' and extra != 'group-15-django-tailwind-django52' and extra != 'group-15-django-tailwind-django60' or extra == 'group-15-django-tailwind-django52' and (extra == 'group-15-django-tailwind-django60' or extra == 'group-15-django-tailwind-django61') or extra == 'group-15-django-tailwind-django60' and extra == 'group-15-django-tailwind-django61'" },
+    { name = "sqlparse", marker = "python_full_version >= '3.12' and extra != 'group-15-django-tailwind-django52' and extra != 'group-15-django-tailwind-django60' or extra == 'group-15-django-tailwind-django52' and (extra == 'group-15-django-tailwind-django60' or extra == 'group-15-django-tailwind-django61') or extra == 'group-15-django-tailwind-django60' and extra == 'group-15-django-tailwind-django61'" },
+    { name = "tzdata", marker = "python_full_version >= '3.12' and sys_platform == 'win32' and extra != 'group-15-django-tailwind-django52' and extra != 'group-15-django-tailwind-django60' or extra == 'group-15-django-tailwind-django52' and (extra == 'group-15-django-tailwind-django60' or extra == 'group-15-django-tailwind-django61') or extra == 'group-15-django-tailwind-django60' and extra == 'group-15-django-tailwind-django61'" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/89/24/20d187a22ac821288b53c53b8f696019dcb0c7b4f973f052ade19392c74d/django-6.1.2.tar.gz", hash = "sha256:a1e92451ccb8b514e91bbb3b6d186d20b4030558f116b5d9de6535455ff210b7", size = 11251425, upload-time = "2026-10-06T12:53:29.622Z" }
 wheels = [
@@ -339,8 +339,8 @@ source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "asgiref" },
     { name = "django", version = "5.2.18", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.12' or extra == 'group-15-django-tailwind-django52' or (extra == 'group-15-django-tailwind-django60' and extra == 'group-15-django-tailwind-django61')" },
-    { name = "django", version = "6.0.9", source = { registry = "https://pypi.org/simple" }, marker = "(python_full_version >= '3.12' and extra == 'group-15-django-tailwind-django60') or (extra == 'group-15-django-tailwind-django60' and extra == 'group-15-django-tailwind-django61') or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django60') or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django61')" },
-    { name = "django", version = "6.1.2", source = { registry = "https://pypi.org/simple" }, marker = "(python_full_version >= '3.12' and extra != 'group-15-django-tailwind-django52' and extra != 'group-15-django-tailwind-django60') or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django60') or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django61') or (extra == 'group-15-django-tailwind-django60' and extra == 'group-15-django-tailwind-django61')" },
+    { name = "django", version = "6.0.9", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12' and extra == 'group-15-django-tailwind-django60' or extra == 'group-15-django-tailwind-django52' and (extra == 'group-15-django-tailwind-django60' or extra == 'group-15-django-tailwind-django61') or extra == 'group-15-django-tailwind-django60' and extra == 'group-15-django-tailwind-django61'" },
+    { name = "django", version = "6.1.2", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12' and extra != 'group-15-django-tailwind-django52' and extra != 'group-15-django-tailwind-django60' or extra == 'group-15-django-tailwind-django52' and (extra == 'group-15-django-tailwind-django60' or extra == 'group-15-django-tailwind-django61') or extra == 'group-15-django-tailwind-django60' and extra == 'group-15-django-tailwind-django61'" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/79/ef/ab407c1a2f14e13c75a6419a2d124954aa0364f62580ad95a3d31dc6c73d/django_browser_reload-1.21.0.tar.gz", hash = "sha256:3335ad3d107eb657f623d1a8e680dfbcab8a83ae1f94df1895e069dddf5604ba", size = 15800, upload-time = "2025-09-22T17:00:35.199Z" }
 wheels = [
@@ -353,8 +353,8 @@ version = "4.6.0"
 source = { editable = "." }
 dependencies = [
     { name = "django", version = "5.2.18", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.12' or extra == 'group-15-django-tailwind-django52' or (extra == 'group-15-django-tailwind-django60' and extra == 'group-15-django-tailwind-django61')" },
-    { name = "django", version = "6.0.9", source = { registry = "https://pypi.org/simple" }, marker = "(python_full_version >= '3.12' and extra == 'group-15-django-tailwind-django60') or (extra == 'group-15-django-tailwind-django60' and extra == 'group-15-django-tailwind-django61') or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django60') or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django61')" },
-    { name = "django", version = "6.1.2", source = { registry = "https://pypi.org/simple" }, marker = "(python_full_version >= '3.12' and extra != 'group-15-django-tailwind-django52' and extra != 'group-15-django-tailwind-django60') or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django60') or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django61') or (extra == 'group-15-django-tailwind-django60' and extra == 'group-15-django-tailwind-django61')" },
+    { name = "django", version = "6.0.9", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12' and extra == 'group-15-django-tailwind-django60' or extra == 'group-15-django-tailwind-django52' and (extra == 'group-15-django-tailwind-django60' or extra == 'group-15-django-tailwind-django61') or extra == 'group-15-django-tailwind-django60' and extra == 'group-15-django-tailwind-django61'" },
+    { name = "django", version = "6.1.2", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12' and extra != 'group-15-django-tailwind-django52' and extra != 'group-15-django-tailwind-django60' or extra == 'group-15-django-tailwind-django52' and (extra == 'group-15-django-tailwind-django60' or extra == 'group-15-django-tailwind-django61') or extra == 'group-15-django-tailwind-django60' and extra == 'group-15-django-tailwind-django61'" },
     { name = "pytailwindcss" },
 ]
 
@@ -390,8 +390,8 @@ django61 = [
 ]
 docs = [
     { name = "myst-parser" },
-    { name = "sphinx", version = "9.0.4", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.12' or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django60') or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django61') or (extra == 'group-15-django-tailwind-django60' and extra == 'group-15-django-tailwind-django61')" },
-    { name = "sphinx", version = "9.1.0", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12' or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django60') or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django61') or (extra == 'group-15-django-tailwind-django60' and extra == 'group-15-django-tailwind-django61')" },
+    { name = "sphinx", version = "9.0.4", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.12'" },
+    { name = "sphinx", version = "9.1.0", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12'" },
     { name = "sphinx-rtd-theme" },
 ]
 
@@ -447,7 +447,7 @@ name = "honcho"
 version = "2.0.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "colorama", marker = "sys_platform == 'win32' or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django60') or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django61') or (extra == 'group-15-django-tailwind-django60' and extra == 'group-15-django-tailwind-django61')" },
+    { name = "colorama", marker = "sys_platform == 'win32'" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/65/c8/d860888358bf5c8a6e7d78d1b508b59b0e255afd5655f243b8f65166dafd/honcho-2.0.0.tar.gz", hash = "sha256:af3815c03c634bf67d50f114253ea9fef72ecff26e4fd06b29234789ac5b8b2e", size = 45618, upload-time = "2024-10-06T14:26:53.871Z" }
 wheels = [
@@ -673,8 +673,8 @@ dependencies = [
     { name = "markdown-it-py" },
     { name = "mdit-py-plugins" },
     { name = "pyyaml" },
-    { name = "sphinx", version = "9.0.4", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.12' or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django60') or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django61') or (extra == 'group-15-django-tailwind-django60' and extra == 'group-15-django-tailwind-django61')" },
-    { name = "sphinx", version = "9.1.0", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12' or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django60') or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django61') or (extra == 'group-15-django-tailwind-django60' and extra == 'group-15-django-tailwind-django61')" },
+    { name = "sphinx", version = "9.0.4", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.12'" },
+    { name = "sphinx", version = "9.1.0", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12'" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/21/dc/603751677fff302f34396e206b610f556a59d7fe58b9a2145f54e96b48e8/myst_parser-5.1.0.tar.gz", hash = "sha256:ab69322dc6719dcc7f296479dbb70181b66df6ed315064f92dbc85c0e1bf2f02", size = 101182, upload-time = "2026-05-13T09:38:19.361Z" }
 wheels = [
@@ -744,14 +744,14 @@ wheels = [
 
 [[package]]
 name = "pyproject-api"
-version = "1.11.5"
+version = "1.14.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "packaging" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/3c/e1/148e4bbb469b26b6648dac4ee292aed80c1205c06ecd2e32987c7ed3e6f5/pyproject_api-1.11.5.tar.gz", hash = "sha256:79294e79953a30fd3eac04bdf8b57241d33e2c8b7230b94c1b76e4d765fe09ad", size = 25745, upload-time = "2026-10-10T10:03:06.963Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/f2/d8/0dd1483be29d70eea2563ef6971ad898fce9a803400ac0ce5bf6fd0f7357/pyproject_api-1.14.2.tar.gz", hash = "sha256:ca518ea59b8640691cda7dbb5ece3f3006c784a468640fc1bfa8cb18c8d9f9b3", size = 77306, upload-time = "2026-12-17T23:59:00.072Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/9e/36/23ad3400367c009dab172650745895b913dc91edc11306ab2602af7b3f20/pyproject_api-1.11.5-py3-none-any.whl", hash = "sha256:aa546f4e4b76a4ad8412c35dc34cfb5d823172c4a43b44ccd95e75a934990d4a", size = 13566, upload-time = "2026-10-10T10:03:05.564Z" },
+    { url = "https://files.pythonhosted.org/packages/c3/e0/28e48f6bbb29ef5ba36fda1e9d486083e4f031e044650e07839698bb84ed/pyproject_api-1.14.2-py3-none-any.whl", hash = "sha256:f7d49ed7cf3ad66c11e1ad329ffedcdbbb19e602d85add8f8b87b231d8df70c2", size = 69293, upload-time = "2026-12-17T23:58:58.813Z" },
 ]
 
 [[package]]
@@ -768,7 +768,7 @@ name = "pytest"
 version = "9.1.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "colorama", marker = "sys_platform == 'win32' or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django60') or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django61') or (extra == 'group-15-django-tailwind-django60' and extra == 'group-15-django-tailwind-django61')" },
+    { name = "colorama", marker = "sys_platform == 'win32'" },
     { name = "iniconfig" },
     { name = "packaging" },
     { name = "pluggy" },
@@ -805,14 +805,14 @@ wheels = [
 
 [[package]]
 name = "python-discovery"
-version = "1.6.2"
+version = "1.9.16"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "filelock" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/b0/73/54993df8fc57e906dc9b7e01d1d9b0b2d3eb0ce3190639e33dccb12853f7/python_discovery-1.6.2.tar.gz", hash = "sha256:cd1738ca1d37c86ef9d0b654dd46fcee1e41c97c6add12575e8501ced39afdb4", size = 86921, upload-time = "2026-10-10T01:24:27.912Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/f2/a7/fd55dee5ed8ba34c112bb3a166e75ff20a1176781bd32af3d412bd92e7d6/python_discovery-1.9.16.tar.gz", hash = "sha256:e47994a5ee081f7e59bd697f239a786720db74728989c6c5c42ffa17d145712f", size = 159863, upload-time = "2026-12-23T16:44:00.823Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/61/3b/50ed32583bfffa737df67d33b9c15d7b25df232c55ab606d059f610ef6ca/python_discovery-1.6.2-py3-none-any.whl", hash = "sha256:f0c697f95a3aaec4174a6e5e58f5885e25768684bafc76f1afde384709ebdcf2", size = 38912, upload-time = "2026-10-10T01:24:26.721Z" },
+    { url = "https://files.pythonhosted.org/packages/29/0c/9b71d2541077e8cab9735cd25f9aa47e9e5f3e663d0412335bfc6b29a649/python_discovery-1.9.16-py3-none-any.whl", hash = "sha256:9223903b3c5170eeeef83a545acdcb3ded286c1e6907a114b1d6d7d60b48156a", size = 101575, upload-time = "2026-12-23T16:43:59.319Z" },
 ]
 
 [[package]]
@@ -945,23 +945,23 @@ resolution-markers = [
     "python_full_version < '3.12'",
 ]
 dependencies = [
-    { name = "alabaster", marker = "python_full_version < '3.12' or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django60') or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django61') or (extra == 'group-15-django-tailwind-django60' and extra == 'group-15-django-tailwind-django61')" },
-    { name = "babel", marker = "python_full_version < '3.12' or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django60') or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django61') or (extra == 'group-15-django-tailwind-django60' and extra == 'group-15-django-tailwind-django61')" },
-    { name = "colorama", marker = "(python_full_version < '3.12' and sys_platform == 'win32') or (python_full_version >= '3.12' and extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django60') or (python_full_version >= '3.12' and extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django61') or (python_full_version >= '3.12' and extra == 'group-15-django-tailwind-django60' and extra == 'group-15-django-tailwind-django61') or (sys_platform != 'win32' and extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django60') or (sys_platform != 'win32' and extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django61') or (sys_platform != 'win32' and extra == 'group-15-django-tailwind-django60' and extra == 'group-15-django-tailwind-django61')" },
-    { name = "docutils", marker = "python_full_version < '3.12' or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django60') or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django61') or (extra == 'group-15-django-tailwind-django60' and extra == 'group-15-django-tailwind-django61')" },
-    { name = "imagesize", marker = "python_full_version < '3.12' or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django60') or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django61') or (extra == 'group-15-django-tailwind-django60' and extra == 'group-15-django-tailwind-django61')" },
-    { name = "jinja2", marker = "python_full_version < '3.12' or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django60') or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django61') or (extra == 'group-15-django-tailwind-django60' and extra == 'group-15-django-tailwind-django61')" },
-    { name = "packaging", marker = "python_full_version < '3.12' or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django60') or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django61') or (extra == 'group-15-django-tailwind-django60' and extra == 'group-15-django-tailwind-django61')" },
-    { name = "pygments", marker = "python_full_version < '3.12' or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django60') or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django61') or (extra == 'group-15-django-tailwind-django60' and extra == 'group-15-django-tailwind-django61')" },
-    { name = "requests", marker = "python_full_version < '3.12' or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django60') or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django61') or (extra == 'group-15-django-tailwind-django60' and extra == 'group-15-django-tailwind-django61')" },
-    { name = "roman-numerals", marker = "python_full_version < '3.12' or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django60') or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django61') or (extra == 'group-15-django-tailwind-django60' and extra == 'group-15-django-tailwind-django61')" },
-    { name = "snowballstemmer", marker = "python_full_version < '3.12' or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django60') or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django61') or (extra == 'group-15-django-tailwind-django60' and extra == 'group-15-django-tailwind-django61')" },
-    { name = "sphinxcontrib-applehelp", marker = "python_full_version < '3.12' or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django60') or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django61') or (extra == 'group-15-django-tailwind-django60' and extra == 'group-15-django-tailwind-django61')" },
-    { name = "sphinxcontrib-devhelp", marker = "python_full_version < '3.12' or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django60') or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django61') or (extra == 'group-15-django-tailwind-django60' and extra == 'group-15-django-tailwind-django61')" },
-    { name = "sphinxcontrib-htmlhelp", marker = "python_full_version < '3.12' or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django60') or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django61') or (extra == 'group-15-django-tailwind-django60' and extra == 'group-15-django-tailwind-django61')" },
-    { name = "sphinxcontrib-jsmath", marker = "python_full_version < '3.12' or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django60') or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django61') or (extra == 'group-15-django-tailwind-django60' and extra == 'group-15-django-tailwind-django61')" },
-    { name = "sphinxcontrib-qthelp", marker = "python_full_version < '3.12' or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django60') or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django61') or (extra == 'group-15-django-tailwind-django60' and extra == 'group-15-django-tailwind-django61')" },
-    { name = "sphinxcontrib-serializinghtml", marker = "python_full_version < '3.12' or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django60') or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django61') or (extra == 'group-15-django-tailwind-django60' and extra == 'group-15-django-tailwind-django61')" },
+    { name = "alabaster" },
+    { name = "babel" },
+    { name = "colorama", marker = "sys_platform == 'win32'" },
+    { name = "docutils" },
+    { name = "imagesize" },
+    { name = "jinja2" },
+    { name = "packaging" },
+    { name = "pygments" },
+    { name = "requests" },
+    { name = "roman-numerals" },
+    { name = "snowballstemmer" },
+    { name = "sphinxcontrib-applehelp" },
+    { name = "sphinxcontrib-devhelp" },
+    { name = "sphinxcontrib-htmlhelp" },
+    { name = "sphinxcontrib-jsmath" },
+    { name = "sphinxcontrib-qthelp" },
+    { name = "sphinxcontrib-serializinghtml" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/42/50/a8c6ccc36d5eacdfd7913ddccd15a9cee03ecafc5ee2bc40e1f168d85022/sphinx-9.0.4.tar.gz", hash = "sha256:594ef59d042972abbc581d8baa577404abe4e6c3b04ef61bd7fc2acbd51f3fa3", size = 8710502, upload-time = "2025-12-04T07:45:27.343Z" }
 wheels = [
@@ -976,23 +976,23 @@ resolution-markers = [
     "python_full_version >= '3.12'",
 ]
 dependencies = [
-    { name = "alabaster", marker = "python_full_version >= '3.12' or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django60') or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django61') or (extra == 'group-15-django-tailwind-django60' and extra == 'group-15-django-tailwind-django61')" },
-    { name = "babel", marker = "python_full_version >= '3.12' or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django60') or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django61') or (extra == 'group-15-django-tailwind-django60' and extra == 'group-15-django-tailwind-django61')" },
-    { name = "colorama", marker = "(python_full_version >= '3.12' and sys_platform == 'win32') or (python_full_version < '3.12' and extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django60') or (python_full_version < '3.12' and extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django61') or (python_full_version < '3.12' and extra == 'group-15-django-tailwind-django60' and extra == 'group-15-django-tailwind-django61') or (sys_platform != 'win32' and extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django60') or (sys_platform != 'win32' and extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django61') or (sys_platform != 'win32' and extra == 'group-15-django-tailwind-django60' and extra == 'group-15-django-tailwind-django61')" },
-    { name = "docutils", marker = "python_full_version >= '3.12' or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django60') or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django61') or (extra == 'group-15-django-tailwind-django60' and extra == 'group-15-django-tailwind-django61')" },
-    { name = "imagesize", marker = "python_full_version >= '3.12' or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django60') or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django61') or (extra == 'group-15-django-tailwind-django60' and extra == 'group-15-django-tailwind-django61')" },
-    { name = "jinja2", marker = "python_full_version >= '3.12' or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django60') or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django61') or (extra == 'group-15-django-tailwind-django60' and extra == 'group-15-django-tailwind-django61')" },
-    { name = "packaging", marker = "python_full_version >= '3.12' or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django60') or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django61') or (extra == 'group-15-django-tailwind-django60' and extra == 'group-15-django-tailwind-django61')" },
-    { name = "pygments", marker = "python_full_version >= '3.12' or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django60') or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django61') or (extra == 'group-15-django-tailwind-django60' and extra == 'group-15-django-tailwind-django61')" },
-    { name = "requests", marker = "python_full_version >= '3.12' or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django60') or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django61') or (extra == 'group-15-django-tailwind-django60' and extra == 'group-15-django-tailwind-django61')" },
-    { name = "roman-numerals", marker = "python_full_version >= '3.12' or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django60') or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django61') or (extra == 'group-15-django-tailwind-django60' and extra == 'group-15-django-tailwind-django61')" },
-    { name = "snowballstemmer", marker = "python_full_version >= '3.12' or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django60') or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django61') or (extra == 'group-15-django-tailwind-django60' and extra == 'group-15-django-tailwind-django61')" },
-    { name = "sphinxcontrib-applehelp", marker = "python_full_version >= '3.12' or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django60') or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django61') or (extra == 'group-15-django-tailwind-django60' and extra == 'group-15-django-tailwind-django61')" },
-    { name = "sphinxcontrib-devhelp", marker = "python_full_version >= '3.12' or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django60') or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django61') or (extra == 'group-15-django-tailwind-django60' and extra == 'group-15-django-tailwind-django61')" },
-    { name = "sphinxcontrib-htmlhelp", marker = "python_full_version >= '3.12' or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django60') or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django61') or (extra == 'group-15-django-tailwind-django60' and extra == 'group-15-django-tailwind-django61')" },
-    { name = "sphinxcontrib-jsmath", marker = "python_full_version >= '3.12' or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django60') or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django61') or (extra == 'group-15-django-tailwind-django60' and extra == 'group-15-django-tailwind-django61')" },
-    { name = "sphinxcontrib-qthelp", marker = "python_full_version >= '3.12' or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django60') or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django61') or (extra == 'group-15-django-tailwind-django60' and extra == 'group-15-django-tailwind-django61')" },
-    { name = "sphinxcontrib-serializinghtml", marker = "python_full_version >= '3.12' or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django60') or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django61') or (extra == 'group-15-django-tailwind-django60' and extra == 'group-15-django-tailwind-django61')" },
+    { name = "alabaster" },
+    { name = "babel" },
+    { name = "colorama", marker = "sys_platform == 'win32'" },
+    { name = "docutils" },
+    { name = "imagesize" },
+    { name = "jinja2" },
+    { name = "packaging" },
+    { name = "pygments" },
+    { name = "requests" },
+    { name = "roman-numerals" },
+    { name = "snowballstemmer" },
+    { name = "sphinxcontrib-applehelp" },
+    { name = "sphinxcontrib-devhelp" },
+    { name = "sphinxcontrib-htmlhelp" },
+    { name = "sphinxcontrib-jsmath" },
+    { name = "sphinxcontrib-qthelp" },
+    { name = "sphinxcontrib-serializinghtml" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/cd/bd/f08eb0f4eed5c83f1ba2a3bd18f7745a2b1525fad70660a1c00224ec468a/sphinx-9.1.0.tar.gz", hash = "sha256:7741722357dd75f8190766926071fed3bdc211c74dd2d7d4df5404da95930ddb", size = 8718324, upload-time = "2025-12-31T15:09:27.646Z" }
 wheels = [
@@ -1005,8 +1005,8 @@ version = "3.1.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "docutils" },
-    { name = "sphinx", version = "9.0.4", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.12' or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django60') or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django61') or (extra == 'group-15-django-tailwind-django60' and extra == 'group-15-django-tailwind-django61')" },
-    { name = "sphinx", version = "9.1.0", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12' or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django60') or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django61') or (extra == 'group-15-django-tailwind-django60' and extra == 'group-15-django-tailwind-django61')" },
+    { name = "sphinx", version = "9.0.4", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.12'" },
+    { name = "sphinx", version = "9.1.0", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12'" },
     { name = "sphinxcontrib-jquery" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/84/68/a1bfbf38c0f7bccc9b10bbf76b94606f64acb1552ae394f0b8285bfaea25/sphinx_rtd_theme-3.1.0.tar.gz", hash = "sha256:b44276f2c276e909239a4f6c955aa667aaafeb78597923b1c60babc76db78e4c", size = 7620915, upload-time = "2026-01-12T16:03:31.17Z" }
@@ -1046,8 +1046,8 @@ name = "sphinxcontrib-jquery"
 version = "4.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "sphinx", version = "9.0.4", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.12' or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django60') or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django61') or (extra == 'group-15-django-tailwind-django60' and extra == 'group-15-django-tailwind-django61')" },
-    { name = "sphinx", version = "9.1.0", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12' or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django60') or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django61') or (extra == 'group-15-django-tailwind-django60' and extra == 'group-15-django-tailwind-django61')" },
+    { name = "sphinx", version = "9.0.4", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.12'" },
+    { name = "sphinx", version = "9.1.0", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12'" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/de/f3/aa67467e051df70a6330fe7770894b3e4f09436dea6881ae0b4f3d87cad8/sphinxcontrib-jquery-4.1.tar.gz", hash = "sha256:1620739f04e36a2c779f1a131a2dfd49b2fd07351bf1968ced074365933abc7a", size = 122331, upload-time = "2023-03-14T15:01:01.944Z" }
 wheels = [
@@ -1110,7 +1110,7 @@ wheels = [
 
 [[package]]
 name = "tox"
-version = "4.65.4"
+version = "4.71.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "cachetools" },
@@ -1122,12 +1122,12 @@ dependencies = [
     { name = "pyproject-api" },
     { name = "python-discovery" },
     { name = "tomli-w" },
-    { name = "typing-extensions", marker = "python_full_version < '3.13' or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django60') or (extra == 'group-15-django-tailwind-django52' and extra == 'group-15-django-tailwind-django61') or (extra == 'group-15-django-tailwind-django60' and extra == 'group-15-django-tailwind-django61')" },
+    { name = "typing-extensions", marker = "python_full_version < '3.13'" },
     { name = "virtualenv" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/58/e0/3e2a5f99e0559879cc02ca11d483ae9f48bd5d7d28a725560334f1b75452/tox-4.65.4.tar.gz", hash = "sha256:e416fcfef86874001ba90787c282f4c6ecae6e2e167dbe65e7b8b53f9d43c931", size = 343656, upload-time = "2026-10-12T08:01:09.061Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/46/4f/fbad4a8d9f0f98e2244d60ee9ba4e3588b4100d272bbbc0b1182267fdbc5/tox-4.71.1.tar.gz", hash = "sha256:edb1f1c35f37ad6a8e67d3ce0cf9c06d176da33bf1b6e1f1751e502b8e2a6d20", size = 604567, upload-time = "2026-12-19T15:05:53.743Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/46/0e/c5d5baade75057939b00589a4bb1a045b9282f84487f148398047bc2c482/tox-4.65.4-py3-none-any.whl", hash = "sha256:1c4f29c5886ad46228da8a023f8f82167db2ff3da7a6da060f9d4fc3dc2e2dd0", size = 237610, upload-time = "2026-10-12T08:01:07.37Z" },
+    { url = "https://files.pythonhosted.org/packages/08/67/30808e5a2b39f253aa1683ea96361aeee0dfa149c5ec5b7365f4846f0310/tox-4.71.1-py3-none-any.whl", hash = "sha256:ccbd0364b379f04d1c81fc28946fc6ef4f4753469822cdcd062d36a0f4c0a96f", size = 430948, upload-time = "2026-12-19T15:05:51.969Z" },
 ]
 
 [[package]]
